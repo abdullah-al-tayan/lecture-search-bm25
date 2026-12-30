@@ -1,0 +1,16 @@
+[project]
+name = "lecture-search-bm25"
+version = "0.2.0"
+description = "Offline lecture-note search engine using Python stdlib, SQLite, and Okapi BM25 ranking"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+lsearch = "lsearch.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
